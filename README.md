@@ -64,5 +64,147 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Mehamakor: local food in Israel is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://mehamakor.co.il/
+Mehamakor connects Israeli producers and consumers, offering a platform for local food ordering and delivery. The service highlights regional farms, markets, and artisanal producers, enabling users to browse, purchase, and receive fresh produce directly to their homes. It emphasizes sustainability, community support, and transparent sourcing, fostering a vibrant local food ecosystem across Israel.
+
+**Areas:** Food · Marketplace · Israel · Local · Sustainability
+
+## Mehamakor: local food in Israel on APIs.io
+
+Everything profiled for Mehamakor: local food in Israel is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mehamakor-co-il/](https://apis.io/providers/mehamakor-co-il/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Mehamakor: local food in Israel Events API](https://apis.io/apis/mehamakor-co-il/mehamakor-co-il-events-api/) — The events API from Mehamakor: local food in Israel, for events.
+- [Mehamakor: local food in Israel Experiences API](https://apis.io/apis/mehamakor-co-il/mehamakor-co-il-experiences-api/) — The experiences API from Mehamakor: local food in Israel, for experiences.
+- [Mehamakor: local food in Israel Group Buys API](https://apis.io/apis/mehamakor-co-il/mehamakor-co-il-group-buys-api/) — The group-buys API from Mehamakor: local food in Israel, for group-buys.
+- [Mehamakor: local food in Israel Producer Recipes API](https://apis.io/apis/mehamakor-co-il/mehamakor-co-il-producer-recipes-api/) — The producer-recipes API from Mehamakor: local food in Israel, for producer-recipes.
+- [Mehamakor: local food in Israel Producers API](https://apis.io/apis/mehamakor-co-il/mehamakor-co-il-producers-api/) — The producers API from Mehamakor: local food in Israel, for producers.
+- [Mehamakor: local food in Israel Product Orders API](https://apis.io/apis/mehamakor-co-il/mehamakor-co-il-product-orders-api/) — The product-orders API from Mehamakor: local food in Israel, for product-orders.
+- [Mehamakor: local food in Israel Rescue API](https://apis.io/apis/mehamakor-co-il/mehamakor-co-il-rescue-api/) — The rescue API from Mehamakor: local food in Israel, for rescue.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Mehamakor: local food in Israel Agentic Access](https://apis.io/agentic-access/mehamakor-co-il/mehamakor-co-il-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EventOut](https://apis.io/schemas/mehamakor-co-il/mehamakor-co-il-event-out/)
+- [ExperienceListOut](https://apis.io/schemas/mehamakor-co-il/mehamakor-co-il-experience-list-out/)
+- [GroupBuyOut](https://apis.io/schemas/mehamakor-co-il/mehamakor-co-il-group-buy-out/)
+- [ProducerDetailOut](https://apis.io/schemas/mehamakor-co-il/mehamakor-co-il-producer-detail-out/)
+- [ProducerListOut](https://apis.io/schemas/mehamakor-co-il/mehamakor-co-il-producer-list-out/)
+- [RescueOfferPublicOut](https://apis.io/schemas/mehamakor-co-il/mehamakor-co-il-rescue-offer-public-out/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mehamakor Co Il Context](https://apis.io/jsonld/mehamakor-co-il/mehamakor-co-il-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Mehamakor: local food in Israel API Rules](https://apis.io/rules/mehamakor-co-il/mehamakor-co-il-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Mehamakor: local food in Israel Authentication](https://apis.io/security/mehamakor-co-il/mehamakor-co-il-authentication/)
+- [Mehamakor: local food in Israel Domain Security](https://apis.io/security/mehamakor-co-il/mehamakor-co-il-domain-security/)
+- [Mehamakor: local food in Israel Vulnerability Disclosure](https://apis.io/security/mehamakor-co-il/mehamakor-co-il-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Mehamakor: local food in Israel Scopes](https://apis.io/scopes/mehamakor-co-il/mehamakor-co-il-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Mehamakor: local food in Israel Plans Pricing](https://apis.io/plans/mehamakor-co-il/mehamakor-co-il-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://mehamakor.co.il/)
+- [Documentation](https://mehamakor.co.il/about/for-businesses/guides)
+- [API reference](https://mehamakor.co.il/llms.txt)
+- [Pricing](https://mehamakor.co.il/join/pricing)
+- [Sign up](https://mehamakor.co.il/register/producer)
+- [Support](https://mehamakor.co.il/help)
+- [Security](https://mehamakor.co.il/SECURITY.md)
+- [Terms of service](https://mehamakor.co.il/terms)
+- [Privacy policy](https://mehamakor.co.il/privacy)
+
+## API Evangelist rating
+
+**Kin Score 59.4** — strong · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 64.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 59.1 |
+
+**Agent readiness 46.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mehamakor-co-il/](https://apis.io/providers/mehamakor-co-il/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Mehamakor: local food in Israel: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/mehamakor-co-il/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
